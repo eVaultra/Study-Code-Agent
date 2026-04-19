@@ -1,2 +1,3 @@
 # Study-Code-Agent
-my repository for studying code agent\
+my repository for studying code agent
+
